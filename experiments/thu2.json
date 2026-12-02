@@ -1,0 +1,12 @@
+{
+  "note": "Thử giảm từ 200 xuống 100 ảnh CARLA để xem model có thích nghi tốt hơn với ảnh thật không.",
+  "real": 1,
+  "synth": {
+    "count": 100
+  },
+  "augment": {},
+  "offline": {},
+  "iterations": 400,
+  "imgsz": 480,
+  "freeze": 10
+}
