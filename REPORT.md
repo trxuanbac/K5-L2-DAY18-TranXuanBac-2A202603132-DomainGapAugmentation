@@ -2,7 +2,7 @@
 
 Mã số: 2A202603132
 
-Link fork GitHub: <https://github.com/trxuanbac/K5-L2L3-Lab-Day18-TranXuanBac-2A202603132-DomainGap-Augmentation>
+Link fork GitHub: <https://github.com/trxuanbac/K5-L2-DAY18-TranXuanBac-2A202603132-DomainGapAugmentation>
 
 Nơi train và thiết bị (CPU/GPU): Kaggle, GPU CUDA (thiết bị `0` trong log).
 
